@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Free online PDF creator - combine images into PDF with compression. 100% local processing, no data upload. Works offline.">
+    <meta name="theme-color" content="#6366f1">
+    <meta name="keywords" content="PDF creator, image to PDF, compress PDF, free PDF tool, no upload">
+    <meta name="author" content="Sankha Adak">
+    <meta name="robots" content="index, follow">
+    <meta name="og:title" content="PDF Creator - Combine & Compress Images">
+    <meta name="og:description" content="Free, fast, secure PDF creator. No data upload. 100% privacy.">
+    <meta name="og:type" content="website">
+    <title>PDF Creator - Combine & Compress Images Instantly</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+    <div class="app-wrapper">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="navbar-content">
+                <div class="logo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" class="logo-icon">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                    </svg>
+                    <span class="logo-text">PDF Creator</span>
+                </div>
+                <div class="nav-controls">
+                    <button class="theme-toggle" id="themeToggle" title="Toggle Theme" aria-label="Toggle dark/light mode">🌙</button>
+                    <button class="language-toggle" id="languageToggle" title="Toggle Language" aria-label="Toggle English/Bengali">EN</button>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="header-title" data-en="📄 Create PDFs Instantly" data-bn="📄 তাৎক্ষণিক PDF তৈরি করুন">📄 Create PDFs Instantly</h1>
+                <p class="header-subtitle" data-en="Combine images • Compress files • Zero uploads • 100% Private" data-bn="ছবি একত্রিত করুন • ফাইল সংকুচিত করুন • কোন আপলোড নেই • ১০০% ব্যক্তিগত">Combine images • Compress files • Zero uploads • 100% Private</p>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Features Row -->
+            <section class="features-row">
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3 data-en="100% Secure" data-bn="১০০% সুরক্ষিত">100% Secure</h3>
+                    <p data-en="No server uploads. Everything stays on your device." data-bn="কোন সার্ভার আপলোড নেই। সবকিছু আপনার ডিভাইসে থাকে।">No server uploads</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 data-en="Lightning Fast" data-bn="বিদ্যুৎ দ্রুত">Lightning Fast</h3>
+                    <p data-en="Process PDFs instantly in your browser." data-bn="ব্রাউজারে তাৎক্ষণিক প্রক্রিয়া করুন।">Instant processing</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3 data-en="Mobile Ready" data-bn="মোবাইল প্রস্তুত">Mobile Ready</h3>
+                    <p data-en="Works on phone, tablet, and desktop." data-bn="ফোন, ট্যাবলেট, ডেস্কটপে কাজ করে।">All devices</p>
+                </div>
+            </section>
+
+            <!-- Upload Section -->
+            <section class="upload-section">
+                <div class="section-title">
+                    <h2 data-en="Step 1: Add Files" data-bn="ধাপ ১: ফাইল যোগ করুন">Step 1: Add Files</h2>
+                </div>
+                <div class="upload-buttons">
+                    <div class="upload-area" id="uploadArea">
+                        <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="17 8 12 3 7 8"></polyline>
+                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                        </svg>
+                        <h3 class="upload-title" data-en="Drop files here or click to upload" data-bn="ফাইলগুলি এখানে ড্রপ করুন বা আপলোড করতে ক্লিক করুন">Drop files here or click to upload</h3>
+                        <p class="upload-hint" data-en="Supported: PNG, JPG, JPEG, BMP, WebP" data-bn="সমর্থিত: PNG, JPG, JPEG, BMP, WebP">Supported: PNG, JPG, JPEG, BMP, WebP</p>
+                        <input type="file" id="fileInput" multiple accept=".png,.jpg,.jpeg,.bmp,.webp,image/*" hidden>
+                    </div>
+                    <button class="camera-btn" id="cameraBtn" title="Capture from camera" aria-label="Capture from camera">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                            <circle cx="12" cy="13" r="4"></circle>
+                        </svg>
+                        <span class="camera-label" data-en="Camera" data-bn="ক্যামেরা">Camera</span>
+                    </button>
+                    <input type="file" id="cameraInput" accept="image/*" capture="environment" hidden>
+                </div>
+            </section>
+
+            <!-- Files List -->
+            <section class="files-section">
+                <div class="section-title">
+                    <h2>
+                        <span data-en="Step 2: Review Files" data-bn="ধাপ ২: ফাইল পর্যালোচনা করুন">Step 2: Review Files</span>
+                        <span class="file-count" id="fileCount">(0)</span>
+                    </h2>
+                </div>
+                <div class="files-list" id="filesList">
+                    <p class="empty-state" data-en="No files uploaded yet. Start by uploading images above." data-bn="এখনও কোনও ফাইল আপলোড করা হয়নি। উপরে ছবি আপলোড করে শুরু করুন।">No files uploaded yet</p>
+                </div>
+            </section>
+
+            <!-- Settings Section -->
+            <section class="settings-section">
+                <div class="section-title">
+                    <h2 data-en="Step 3: Customize Settings" data-bn="ধাপ ৩: সেটিংস কাস্টমাইজ করুন">Step 3: Customize Settings</h2>
+                </div>
+                
+                <div class="settings-grid">
+                    <div class="setting-group">
+                        <label for="qualitySlider">
+                            <span class="quality-label" data-en="Quality" data-bn="গুণমান">Quality</span>
+                            <span class="quality-value" id="qualityValue">80%</span>
+                        </label>
+                        <input type="range" id="qualitySlider" min="30" max="100" value="80" class="slider">
+                        <p class="setting-hint" data-en="Lower = smaller file, Higher = better quality" data-bn="কম = ছোট ফাইল, বেশি = ভাল গুণমান">Lower = smaller file</p>
+                    </div>
+
+                    <div class="setting-group">
+                        <label for="orientationSelect" class="orientation-label" data-en="Orientation" data-bn="অভিযোজন">Orientation</label>
+                        <select id="orientationSelect" class="select-input">
+                            <option value="portrait" data-en="Portrait" data-bn="পোর্ট্রেট">Portrait</option>
+                            <option value="landscape" data-en="Landscape" data-bn="ল্যান্ডস্কেপ">Landscape</option>
+                        </select>
+                    </div>
+
+                    <div class="setting-group">
+                        <label for="formatSelect" class="format-label" data-en="Page Size" data-bn="পৃষ্ঠার আকার">Page Size</label>
+                        <select id="formatSelect" class="select-input">
+                            <option value="a4">A4</option>
+                            <option value="letter">Letter</option>
+                            <option value="a3">A3</option>
+                            <option value="a5">A5</option>
+                        </select>
+                    </div>
+
+                    <div class="setting-group checkbox">
+                        <label>
+                            <input type="checkbox" id="fitToPage" checked>
+                            <span class="fit-label" data-en="Fit images to page" data-bn="চিত্রগুলি পৃষ্ঠায় ফিট করুন">Fit images to page</span>
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Action Buttons -->
+            <section class="actions-section">
+                <button class="btn btn-secondary" id="clearBtn" data-en="Clear All" data-bn="সব মুছুন">Clear All</button>
+                <button class="btn btn-primary" id="downloadBtn" disabled data-en="Generate & Download PDF" data-bn="PDF তৈরি ও ডাউনলোড করুন">Generate & Download PDF</button>
+            </section>
+
+            <!-- Progress Section -->
+            <div class="progress-container" id="progressContainer" style="display: none;">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <p class="progress-text" id="progressText" data-en="Processing..." data-bn="প্রক্রিয়াকরণ চলছে...">Processing...</p>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p class="footer-privacy" data-en="💚 All processing happens on your device. No data is stored or uploaded." data-bn="💚 সমস্ত প্রক্রিয়াকরণ আপনার ডিভাইসে ঘটে। কোনও ডেটা সংরক্ষণ বা আপলোড করা হয় না।">💚 All processing happens on your device</p>
+                <p class="footer-credit">Made with ❤️ by Sankha Adak</p>
+                <p class="footer-version">v2.0 | Secure • Privacy • Fast</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
